@@ -1,0 +1,2 @@
+- What is `input_pullup`?
+  - https://roboticsbackend.com/arduino-input_pullup-pinmode/
