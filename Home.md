@@ -8,3 +8,4 @@ Welcome to the vumanoid wiki!
 ## Modules
 - [[Object Recognition]]
 - [[Speech Recognition]]
+- [[Arduino]]
