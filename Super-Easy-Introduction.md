@@ -31,4 +31,7 @@ Welcome to the Intro to AI Hackathon, fellow tech enthusiasts! 🤖 In this supe
 
 - Open Visual Studio Code – your code playground! 🎮
 - Go to the "View" menu and select "Git" – the secret hideout for your code versions.
-- In the Source Control tab (the one that just appeared on the left sidebar), you can now initialize a Git repository and start tracking your code changes 🕵️
+- In the Source Control tab (the one that just appeared on the left sidebar), you can now click "Clone Repository" and paste in "https://github.com/kai-vu/vumanoid.git" to start tracking your code changes 🕵️
+- It should look like this:
+
+![](https://raw.githubusercontent.com/wiki/kai-vu/vumanoid/vscode.png)
