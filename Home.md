@@ -1,4 +1,3 @@
-# Project setup
 Welcome to the vumanoid wiki!
 
 - [[Super Easy Introduction]]
