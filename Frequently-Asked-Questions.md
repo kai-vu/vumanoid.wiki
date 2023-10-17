@@ -1,4 +1,5 @@
-## pyaudio fails
+## Pyaudio installation fails
+`ERROR: Could not build wheels for pyaudio, which is required to install pyproject.toml-based projects`
 * On mac: `brew install portaudio`
 ## Model loading (vision.py)
 I modified line 25 from 'yolov3-tiny' to 'yolov3' because I only had the weights and configuration files for the latter. 
