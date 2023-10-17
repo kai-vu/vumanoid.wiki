@@ -1,7 +1,7 @@
 Welcome to the vumanoid wiki!
 
 - [[Super Easy Introduction]]
-- [[Frequently Asked Questions]]
+- [[FAQs]]
 - [[How to use VS Code]]
 - [[Project Ideas]]
 
